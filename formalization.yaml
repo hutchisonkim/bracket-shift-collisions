@@ -1,0 +1,68 @@
+version: v0.4
+project:
+  name: Exact collision counts and generalized collision profiles for additive subtraction
+    bracket sequences
+  authors:
+  - Kim Hutchison
+  responsible_maintainers:
+  - Kim Hutchison
+  license: Apache-2.0
+  description: 'This joint development addresses Question 20(i) and (ii) of Larsson
+    and Manabe''s *Additive Subtraction Games* (Q19(i) and (ii) in v1). The Part (i)
+    target is the finite-period count of distinct lower collision endpoints and a
+    nonemptiness criterion for positive shifts in the stated domain. The Part (ii)
+    target is a generalized collision profile with pointwise correspondence to the
+    original three-region profile in the original regime.
+
+
+    The submission does not claim Q20(iii), a least-period result, or results for
+    broader parameter classes.'
+sources:
+- title: Exact collision counts and generalized collision profiles for additive subtraction
+    bracket sequences
+  type: original-proof
+  relationship: other
+  note: >-
+    To the best of the author's knowledge, this is the first public presentation of the
+    exact finite-period collision count and nonemptiness criterion for arbitrary positive
+    heap shifts for the Question 20 bracket and of the generalized block profile recovering
+    the original three-region case. See README for the comparison through December 17,
+    2026.
+- title: Additive Subtraction Games
+  authors:
+  - Urban Larsson
+  - Hikaru Manabe
+  location: https://arxiv.org/abs/2603.10414v2
+  relationship: background
+  note: Sections 4 and 7; Questions 20(i) and (ii). The original restricted result
+    is credited, not claimed as new.
+  type: paper
+  license: CC-BY-NC-SA-4.0
+- title: Purely Periodic Three-move Subtraction Games
+  authors:
+  - Hikaru Manabe
+  location: https://arxiv.org/abs/2609.05358v2
+  relationship: background
+  type: paper
+  note: >-
+    September 16, 2026, v2; Lemmas 12–13 and Theorem 36. Floor-difference framework and
+    special-shift overlap count in the overlapping regime.
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 91A46
+automation:
+  methods:
+  - method: agent
+    models: []
+    tool_setup: ChatGPT assisted with mathematical arguments, Lean proof development,
+      review and verification materials.
+    framework: ChatGPT
+  notes: Kim Hutchison selected the problem and scope and directed the work. Exact
+    underlying model identifiers were not verified in the available project records.
+acknowledgements: Urban Larsson and Hikaru Manabe for the motivating questions; Lean
+  and Mathlib contributors. TrureTuring for the related limiting-density result.
+review:
+  status: self-assessed
+  notes: "The exact module-format sources compiled locally, the selected Challenge and Solution types matched in printed output, and the Solution axiom reports contained only permitted axioms. Comparator and registry verification remain pending."

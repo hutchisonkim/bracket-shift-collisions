@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Q20Registry.exact_public_count",
+    "Q20Registry.exact_public_existence",
+    "Q20Registry.public_block_profile",
+    "Q20Registry.original_three_region_bridge",
+    "Q20Registry.scoped_zero_anchor",
+    "Q20Registry.scoped_multiple_anchors"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "definition_names": []
+}

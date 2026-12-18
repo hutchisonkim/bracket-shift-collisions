@@ -1,0 +1,16 @@
+name = "q20"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["CollisionR05", "CollisionR06A", "CollisionRC03A", "CollisionRC04CR1", "CollisionRC04FinalR1", "CollisionRC04WR1", "PublicationI_A04A05_Reconstruction", "PublicationI_ModularProfile", "PublicationI_OriginalThreeRegionBridge", "PublicationI_ScopedAnchorFailures", "Q20RegistryDraft", "Q20RegistrySpec", "Solution"]
