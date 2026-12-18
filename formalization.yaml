@@ -7,16 +7,17 @@ project:
   responsible_maintainers:
   - Kim Hutchison
   license: Apache-2.0
-  description: 'This joint development addresses Question 20(i) and (ii) of Larsson
-    and Manabe''s *Additive Subtraction Games* (Q19(i) and (ii) in v1). The Part (i)
-    target is the finite-period count of distinct lower collision endpoints and a
-    nonemptiness criterion for positive shifts in the stated domain. The Part (ii)
-    target is a generalized collision profile with pointwise correspondence to the
-    original three-region profile in the original regime.
-
-
-    The submission does not claim Q20(iii), a least-period result, or results for
-    broader parameter classes.'
+  description: >-
+    For positive coprime integers a and δ, set wₙ = n + a⌊n/a⌋ +
+    (a + δ)⌊n/δ⌋ for n ≥ 0. For every positive integer shift k, we count
+    the distinct values x in [0, a(3δ + a)) for which x and x + k are both
+    values of the sequence. Such a collision exists exactly when the count
+    is positive. We also count the collision starts in each index block
+    [ah, a(h + 1)) for h ≥ 0. When k = δ and a < δ < 2a, the block formula
+    recovers the original three-region count and identifies the individual
+    starts. These results answer Questions 20(i) and (ii) of Larsson and
+    Manabe. They do not assert a least period or address the density
+    question in Part (iii).
 sources:
 - title: Exact collision counts and generalized collision profiles for additive subtraction
     bracket sequences
