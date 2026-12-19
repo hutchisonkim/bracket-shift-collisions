@@ -10,9 +10,9 @@ jobs:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@371b10270cd842146ac1d535cfa756092da526ff
     with:
       repository: hutchisonkim/bracket-shift-collisions
-      commit: 16ccc74199e32d1fe13e293253934a0c6ee5a7f5
+      commit: 655d261891ea3bac7bc62a2bd226b3d4000aef0d
       pipeline_commit: 371b10270cd842146ac1d535cfa756092da526ff
-      request_id: q20preflight
+      request_id: q20prefnew01
       mode: full
       execution_profile: palomar-standard-v1
       options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
