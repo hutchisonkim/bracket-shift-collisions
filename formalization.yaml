@@ -19,24 +19,18 @@ project:
     Manabe. They do not assert a least period or address the density
     question in Part (iii).
 sources:
-- title: Exact collision counts and generalized collision profiles for additive subtraction
-    bracket sequences
-  type: original-proof
-  relationship: other
-  note: >-
-    To the best of the author's knowledge, this is the first public presentation of the
-    exact finite-period collision count and nonemptiness criterion for arbitrary positive
-    heap shifts for the Question 20 bracket and of the generalized block profile recovering
-    the original three-region case. See README for the comparison through December 17,
-    2026.
 - title: Additive Subtraction Games
   authors:
   - Urban Larsson
   - Hikaru Manabe
   location: https://arxiv.org/abs/2603.10414v2
-  relationship: background
-  note: Sections 4 and 7; Questions 20(i) and (ii). The original restricted result
-    is credited, not claimed as new.
+  relationship: adapts
+  note: >-
+    Sections 4 and 7; Questions 20(i) and (ii). The selected Lean statements
+    formalize the paper's restricted three-region block count as a special case
+    and extend the count and nonemptiness criterion to arbitrary positive shifts
+    and the block profile to each index block. The restricted count is not
+    claimed as new.
   type: paper
   license: CC-BY-NC-SA-4.0
 - title: Purely Periodic Three-move Subtraction Games
@@ -48,6 +42,15 @@ sources:
   note: >-
     September 16, 2026, v2; Lemmas 12–13 and Theorem 36. Floor-difference framework and
     special-shift overlap count in the overlapping regime.
+related_formalizations:
+- id: https://github.com/the-omega-institute/trureturing/blob/5c622ead9d0188279e054c5b89e81fedfe101f9c/D5/S3/Arith/Density/RationalBracketCollisionDensity.lean
+  relationship: other
+  note: >-
+    TrureTuring's Lean declaration result proves existence and rationality of
+    the limiting collision density, addressing part of Question 20(iii).
+    This selection instead proves exact finite-period counts of distinct lower
+    collision endpoints, a nonemptiness criterion, and an index-block profile
+    for arbitrary positive shifts. It does not prove the limiting-density result.
 classification:
   arxiv:
   - math.CO
